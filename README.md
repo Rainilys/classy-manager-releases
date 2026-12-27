@@ -1,2 +1,2 @@
-# classy-manager-releases
+# Classy Manager
 This repository contains releases only.
